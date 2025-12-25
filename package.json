@@ -1,0 +1,10 @@
+{
+    "name": "com.data-unknown.helper",
+    "version": "1.0.0",
+    "displayName": "data_unknown Helper",
+    "description": "Utility tools for Unity animation and scene management",
+    "unity": "2019.4",
+    "author": {
+        "name": "data_unknown"
+    }
+}
